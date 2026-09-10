@@ -54,4 +54,3 @@ Flags:
 ## Certificate & Profile
 
 - **Boot.dev Profile:** [boot.dev/u/thejoceph](https://www.boot.dev/u/thejoceph)
-- **Course Certificate:** _(Will be linked upon verification)_
